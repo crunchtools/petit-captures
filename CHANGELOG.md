@@ -15,3 +15,8 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 - Dependabot auto-merges GitHub Actions minor and patch updates.
 - Gourmand and Gatehouse gates, `.pre-commit-config.yaml` and `.gitignore`
   for the Gourmand cache.
+
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
